@@ -33,12 +33,11 @@
     // Lecture Notes
     "title.teaching": "Notas de Aula | Joubert Cavalcante",
     "tc.h1": "Notas de aula",
-    "tc.subtitle": "Notas de teoria econômica, econometria e inferência causal, com a matemática que elas exigem.",
     "tc.label": "Notas em andamento",
     "tc.lead": "Escrevo cada título desde o início e procuro mantê-lo autocontido, de modo que não é preciso nenhum curso nem professor específico para ler. Nenhum está terminado: publico cada parte quando fico satisfeito com ela.",
     "tc.status.prep": "Em preparação",
-    "tc.ra": "Análise Real: para Economistas",
-    "tc.ra.p": "Como ler e como escrever uma demonstração e, depois, sequências e topologia, continuidade e diferenciação, compacidade e os teoremas de otimização pressupostos em todo o resto da economia.",
+    "tc.ma": "Análise Matemática para Teoria Econômica",
+    "tc.ma.p": "Começa pela lógica e pelos métodos de demonstração e constrói os números reais do zero. Daí segue para análise em &#8477;<sup>n</sup> e otimização, espaços métricos e o Teorema do Máximo, espaços de Banach e de Hilbert com teoria do ponto fixo, análise convexa e dualidade, e medida e integral de Lebesgue, terminando em programação dinâmica, controle ótimo, equilíbrio geral e teoria dos jogos.",
     // Not on the page yet: kept for the titles still to be published.
     "tc.prob": "Probabilidade e Inferência Estatística",
     "tc.prob.p": "Distribuições e estimação, testes de hipóteses e os argumentos assintóticos por trás dos resultados econométricos usuais, demonstrados em vez de apenas citados.",

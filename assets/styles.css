@@ -107,6 +107,11 @@ p:last-child {
   margin-bottom: 0;
 }
 
+/* Keep superscripts (such as the n in R^n) from opening up the line spacing. */
+sup {
+  line-height: 0;
+}
+
 .label {
   font-family: var(--sans);
   font-size: var(--fs-label);
