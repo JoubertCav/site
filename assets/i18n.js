@@ -34,7 +34,7 @@
     "title.teaching": "Notas de Aula | Joubert Cavalcante",
     "tc.h1": "Notas de aula",
     "tc.label": "Notas em andamento",
-    "tc.lead": "Escrevo cada título desde o início e procuro mantê-lo autocontido, de modo que não é preciso nenhum curso nem professor específico para ler. Nenhum está terminado: publico cada parte quando fico satisfeito com ela.",
+    "tc.lead": "Notas que escrevo ao longo dos estudos, construindo cada assunto desde os fundamentos para que possa ser lido por conta própria. Ainda estão em escrita e revisão.",
     "tc.status.prep": "Em preparação",
     "tc.ma": "Análise Matemática para Teoria Econômica",
     "tc.ma.p": "Começa pela lógica e pelos métodos de demonstração e constrói os números reais do zero. Daí segue para análise em &#8477;<sup>n</sup> e otimização, espaços métricos e o Teorema do Máximo, espaços de Banach e de Hilbert com teoria do ponto fixo, análise convexa e dualidade, e medida e integral de Lebesgue, terminando em programação dinâmica, controle ótimo, equilíbrio geral e teoria dos jogos.",
