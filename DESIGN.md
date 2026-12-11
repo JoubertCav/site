@@ -130,6 +130,7 @@ Quando o site voltar a ter figuras: traço em `--ink` sobre `--paper`, um único
 ## Restrições técnicas
 
 - HTML, CSS e JS puros, sem build. Estilos em `assets/styles.css`.
+- Os links para `styles.css`, `theme.js` e `i18n.js` levam `?v=AAAAMMDD`. Ao mudar um desses arquivos, troque a data em todas as páginas; senão o navegador usa a cópia antiga em cache e o layout quebra.
 - Manter `data-i18n` em todo texto traduzível e o funcionamento de `assets/i18n.js`.
 - Modo escuro por `[data-theme="dark"]` (`assets/theme.js`), com os tokens da tabela de cor.
 - Não mexer em metadados de SEO, JSON-LD, Google Analytics e verificações do Google.
