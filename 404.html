@@ -6,45 +6,58 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <meta name="description" content="Page not found on Joubert Cavalcante's academic website.">
-  <meta name="theme-color" content="#faf7f1" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#151311" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f0f0f" media="(prefers-color-scheme: dark)">
   <link rel="icon" type="image/svg+xml" href="/site/assets/favicon.svg">
   <title data-i18n="title.404">Page not found | Joubert Cavalcante</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=Schibsted+Grotesk:wght@500;600&amp;display=swap">
   <link rel="stylesheet" href="/site/assets/styles.css">
 </head>
 
 <body>
   <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
-  <header class="site-header">
-    <div class="wrap nav">
-      <a class="brand" href="/site/index.html"><span class="brand-mark">JC</span><span>Joubert Cavalcante</span></a>
-      <nav class="nav-links" aria-label="Main navigation">
+  <header class="masthead">
+    <div class="wrap">
+      <a class="masthead-name" href="/site/index.html">Joubert Cavalcante</a>
+      <div class="rules" aria-hidden="true"></div>
+      <nav class="site-nav label" aria-label="Main navigation">
         <a href="/site/index.html" data-i18n="nav.presentation">Presentation</a>
         <a href="/site/works.html" data-i18n="nav.works">Works</a>
         <a href="/site/teaching.html" data-i18n="nav.lecture">Lecture Notes</a>
         <a href="/site/contact.html" data-i18n="nav.contact">Contact</a>
-        <button class="lang-toggle" type="button" data-lang-toggle>PT</button>
-        <button class="theme-toggle" type="button" data-theme-toggle>Dark</button>
+        <span class="nav-tools">
+          <button type="button" data-lang-toggle>PT</button>
+          <button type="button" data-theme-toggle>Dark</button>
+        </span>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="page-hero">
-      <div class="wrap">
-        <p class="eyebrow" data-i18n="nf.eyebrow">Error 404</p>
-        <h1 data-i18n="nf.h1">Page not found.</h1>
-        <p class="subtitle" data-i18n="nf.subtitle">This page was moved, renamed, or never existed. The links above still work.</p>
-        <div class="page-actions">
+    <div class="wrap">
+      <div class="grid opening">
+        <p class="kicker label" data-i18n="nf.kicker">Error 404</p>
+        <h1 data-i18n="nf.h1">Page not found</h1>
+        <p class="standfirst" data-i18n="nf.subtitle">This page was moved or never existed.</p>
+        <p class="entry-links label">
           <a href="/site/index.html" data-i18n="nf.act.home">Return home</a>
           <a href="/site/teaching.html" data-i18n="nf.act.lecture">Lecture notes</a>
-        </div>
+        </p>
       </div>
-    </section>
+    </div>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap">&copy; 2026 Joubert Cavalcante.</div>
+    <div class="wrap">
+      <div class="label">
+        <span>&copy; 2026 Joubert Cavalcante</span>
+        <a href="mailto:joubert.cavalcante@ufpe.br" data-i18n="footer.email">Email</a>
+        <a href="https://scholar.google.com.br/citations?user=dqPFYL4AAAAJ&amp;hl=pt-BR">Google Scholar</a>
+        <a href="https://github.com/JoubertCav" rel="me">GitHub</a>
+      </div>
+    </div>
   </footer>
   <script src="/site/assets/theme.js"></script>
   <script src="/site/assets/i18n.js"></script>

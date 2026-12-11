@@ -11,74 +11,35 @@
   var pt = {
     // Shared chrome
     "skip": "Ir para o conteúdo",
-    "badge.soon": "Em breve",
     "nav.presentation": "Apresentação",
     "nav.works": "Trabalhos",
     "nav.lecture": "Notas de Aula",
     "nav.contact": "Contato",
+    "footer.email": "E-mail",
 
     // Home
     "title.index": "Joubert Cavalcante | Economia Política",
-    "idx.eyebrow": "Mestrando em Economia",
-    "idx.subtitle": "Sou mestrando em Economia na Universidade Federal de Pernambuco (UFPE). Economia política é o que mais me interessa: por que agentes decidem o que decidem e quanto disso conseguimos explicar com modelos formais e, quando há bons dados, com inferência causal.",
-    "idx.act.works": "Ver trabalhos",
-    "idx.act.lecture": "Notas de aula",
-    "idx.act.contact": "Contato",
-    "idx.label": "Apresentação",
-    "idx.h2": "Interesses, métodos e anotações.",
-    "idx.lead": "Este site é onde reúno o que leio, o que anoto e o material de estudo que monto enquanto aprendo.",
-    "idx.card.interests": "Interesses",
-    "idx.i.pe": "Economia Política",
-    "idx.i.gt": "Teoria dos Jogos",
-    "idx.i.inst": "Instituições e Escolha Coletiva",
-    "idx.i.elect": "Política Eleitoral",
-    "idx.i.strat": "Comportamento Estratégico",
-    "idx.card.tools": "Métodos e ferramentas",
-    "idx.t.model": "Modelagem formal",
-    "idx.t.causal": "Inferência causal",
-    "idx.t.data": "Análise e visualização de dados",
-    "idx.t.code": "Python / R para pesquisa em ciências sociais",
-    "idx.card.notes": "Anotações",
-    "idx.notes.p": "Escrevo anotações para ter certeza de que entendi. Ficam aqui caso sejam úteis a quem estuda o mesmo material.",
-    "idx.footer": "&copy; <span>2026</span> Joubert Cavalcante. Hospedado no GitHub Pages.",
+    "idx.kicker": "Economia &middot; UFPE, Recife",
+    "idx.subtitle": "Sou mestrando em economia na Universidade Federal de Pernambuco. Economia política é o que mais me interessa: o que leva os agentes a decidir como decidem e quanto disso conseguimos explicar com modelos formais e, quando há bons dados, com inferência causal.",
 
     // Works
     "title.works": "Trabalhos | Joubert Cavalcante",
-    "wk.eyebrow": "Trabalhos",
-    "wk.h1": "Artigos, projetos e notas de pesquisa.",
+    "wk.h1": "Trabalhos",
     "wk.motto": "As perguntas que segui longe o bastante para escrever algo sobre elas.",
-    "wk.label": "Seleção",
-    "wk.h2": "Pesquisa",
-    "wk.lead": "Artigos em elaboração, exercícios de dados e replicação, e textos mais curtos: notas técnicas e escritos para um público mais amplo.",
-    "wk.k.paper": "Artigo em elaboração",
-    "wk.k.project": "Projeto",
-    "wk.k.note": "Nota",
-    "wk.p1": "Choques institucionais raramente ficam registrados, e por isso a estacionariedade espacial é difícil de testar. Em vez de supor uma forma funcional para choques que ninguém observa, o teste é construído a partir de comparações contrafactuais. Em avaliação.",
-    "wk.tag.review": "Em avaliação",
-    "wk.tag.paper": "Artigo em elaboração",
-    "wk.tag.spatial": "Estacionariedade espacial",
-    "wk.tag.counter": "Contrafactuais não paramétricos",
-    "wk.h3.project": "Projeto de pesquisa ou base de dados",
-    "wk.p.project": "Um projeto de dados ou replicação, com o código, a documentação e resultados que qualquer pessoa pode rodar de novo.",
-    "wk.tag.data": "Dados",
-    "wk.tag.repl": "Replicação",
-    "wk.h3.note": "Ensaio, artigo ou nota técnica",
-    "wk.p.note": "Algo mais curto: um ensaio, um texto expositivo ou uma nota técnica sobre uma única ideia da economia.",
-    "wk.tag.notes": "Notas",
-    "wk.tag.ext": "Link externo",
+    "wk.label": "Artigos em elaboração",
+    "wk.meta1": "Artigo em elaboração &middot; Em avaliação",
+    "wk.p1": "Choques institucionais raramente ficam registrados, e por isso a estacionariedade espacial é difícil de testar. Em vez de supor uma forma funcional para choques que ninguém observa, o teste é construído a partir de comparações contrafactuais.",
 
     // Lecture Notes
     "title.teaching": "Notas de Aula | Joubert Cavalcante",
-    "tc.eyebrow": "Notas de Aula",
-    "tc.h1": "Notas de aula de pós-graduação.",
-    "tc.motto": "Libera sit scientia.",
+    "tc.h1": "Notas de aula",
     "tc.subtitle": "Notas de teoria econômica, econometria e inferência causal, com a matemática que elas exigem.",
-    "tc.label": "Coleção",
-    "tc.h2": "Notas em andamento",
-    "tc.lead": "Escrevo cada título desde o início e procuro mantê-lo autocontido, de modo que não é preciso nenhum curso nem professor específico para ler. Nenhum está terminado: publico cada parte quando fico satisfeito com ela, em vez de esperar o livro inteiro.",
-    "tc.kicker": "Notas de aula",
+    "tc.label": "Notas em andamento",
+    "tc.lead": "Escrevo cada título desde o início e procuro mantê-lo autocontido, de modo que não é preciso nenhum curso nem professor específico para ler. Nenhum está terminado: publico cada parte quando fico satisfeito com ela.",
+    "tc.status.prep": "Em preparação",
     "tc.ra": "Análise Real: para Economistas",
     "tc.ra.p": "Como ler e como escrever uma demonstração e, depois, sequências e topologia, continuidade e diferenciação, compacidade e os teoremas de otimização pressupostos em todo o resto da economia.",
+    // Not on the page yet: kept for the titles still to be published.
     "tc.prob": "Probabilidade e Inferência Estatística",
     "tc.prob.p": "Distribuições e estimação, testes de hipóteses e os argumentos assintóticos por trás dos resultados econométricos usuais, demonstrados em vez de apenas citados.",
     "tc.ts": "Séries Temporais",
@@ -96,18 +57,16 @@
 
     // Contact
     "title.contact": "Contato | Joubert Cavalcante",
-    "ct.eyebrow": "Contato",
-    "ct.h1": "Contato e links acadêmicos.",
+    "ct.h1": "Contato",
+    "ct.lead": "E-mail é o jeito mais certeiro de me encontrar, seja sobre algo que escrevi, uma dúvida no material daqui ou um erro que você encontrou nele.",
     "ct.label": "Links",
-    "ct.h2": "Entre em contato",
-    "ct.lead": "E-mail é o jeito mais certeiro de me encontrar, seja sobre algo que escrevi, uma dúvida no material daqui ou um erro que você encontrou nele. Os links abaixo também funcionam.",
-    "ct.email": "E-mail\n              <span>joubert.cavalcante@ufpe.br</span>",
+    "ct.email": "E-mail",
 
     // 404
     "title.404": "Página não encontrada | Joubert Cavalcante",
-    "nf.eyebrow": "Erro 404",
-    "nf.h1": "Página não encontrada.",
-    "nf.subtitle": "Esta página foi movida, renomeada ou nunca existiu. Os links acima continuam funcionando.",
+    "nf.kicker": "Erro 404",
+    "nf.h1": "Página não encontrada",
+    "nf.subtitle": "Esta página foi movida ou nunca existiu.",
     "nf.act.home": "Voltar ao início",
     "nf.act.lecture": "Notas de aula"
   };
@@ -143,10 +102,18 @@
     return themeLabels[currentLang()][theme === "dark" ? "dark" : "light"];
   };
 
+  // Spoken name for the theme button; it starts with the visible label.
+  var themeActions = {
+    en: { dark: "switch to light mode", light: "switch to dark mode" },
+    pt: { dark: "mudar para o tema claro", light: "mudar para o tema escuro" }
+  };
+
   function applyThemeLabel() {
     var theme = root.dataset.theme === "dark" ? "dark" : "light";
     document.querySelectorAll("[data-theme-toggle]").forEach(function (button) {
-      button.textContent = window.jcThemeLabel(theme);
+      var label = window.jcThemeLabel(theme);
+      button.textContent = label;
+      button.setAttribute("aria-label", label + ", " + themeActions[currentLang()][theme]);
     });
   }
 
@@ -165,8 +132,9 @@
 
     document.querySelectorAll("[data-lang-toggle]").forEach(function (button) {
       button.textContent = lang === "pt" ? "EN" : "PT";
-      button.setAttribute("aria-label", lang === "pt" ? "Switch to English" : "Mudar para português");
-      button.setAttribute("aria-pressed", lang === "pt" ? "true" : "false");
+      // The accessible name starts with the visible text so voice control ("click PT") works.
+      button.setAttribute("aria-label", lang === "pt" ? "EN, switch to English" : "PT, mudar para português");
+      button.setAttribute("lang", lang === "pt" ? "en" : "pt");
     });
 
     applyThemeLabel();

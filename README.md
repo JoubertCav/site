@@ -12,6 +12,7 @@ Static personal academic website for GitHub Pages.
 - `404.html`: styled not-found page for GitHub Pages
 - `robots.txt` / `sitemap.xml`: crawler guidance for search engines
 - `assets/styles.css`: shared visual design
+- `DESIGN.md`: design guide that every style change follows
 
 ## Publish on GitHub Pages
 
