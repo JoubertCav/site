@@ -21,6 +21,7 @@
     "title.index": "Joubert Cavalcante | Economia Política",
     "idx.kicker": "Economia &middot; UFPE, Recife",
     "idx.subtitle": "Sou mestrando em economia na Universidade Federal de Pernambuco. Economia política é o que mais me interessa: o que leva os agentes a decidir como decidem e quanto disso conseguimos explicar com modelos formais e, quando há bons dados, com inferência causal.",
+    "idx.cv": "Currículo (PDF)",
 
     // Works
     "title.works": "Trabalhos | Joubert Cavalcante",

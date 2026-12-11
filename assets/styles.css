@@ -256,7 +256,7 @@ sup {
   letter-spacing: -0.005em;
 }
 
-.lead .standfirst {
+.lead-body {
   grid-column: 4 / 10;
 }
 
@@ -517,7 +517,7 @@ th.num {
   }
 
   .lead .kicker,
-  .lead .standfirst,
+  .lead-body,
   .portrait,
   .opening h1,
   .opening .standfirst,
