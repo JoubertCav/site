@@ -576,8 +576,76 @@ th.num {
     padding-top: var(--s4);
   }
 
+  /* Menu in two tidy columns with the language and theme buttons stacked on the right,
+     instead of a ragged wrap that leaves one link alone on the second line. */
   .site-nav {
-    gap: 0 1.1rem;
+    display: grid;
+    grid-template-columns: auto auto minmax(0, 1fr);
+    gap: 0 1.25rem;
+    padding: 0.3rem 0;
+  }
+
+  .site-nav a:nth-of-type(odd) {
+    grid-column: 1;
+  }
+
+  .site-nav a:nth-of-type(even) {
+    grid-column: 2;
+  }
+
+  .nav-tools {
+    grid-column: 3;
+    grid-row: 1 / span 2;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0;
+    margin-left: 0;
+  }
+
+  .nav-tools button {
+    text-align: right;
+  }
+
+  /* Book: small cover beside the title, description across the full width. */
+  .book {
+    grid-template-columns: 5.5rem minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    gap: 0 1rem;
+  }
+
+  .book img {
+    grid-row: 1 / span 2;
+  }
+
+  .book .entry {
+    display: contents;
+  }
+
+  .book .entry .label,
+  .book .entry h3 {
+    grid-column: 2;
+  }
+
+  .book .entry .label {
+    margin-top: 0.1rem;
+  }
+
+  .book .entry h3 {
+    align-self: start;
+  }
+
+  .book .entry p:not(.label) {
+    grid-column: 1 / -1;
+    margin-top: var(--s3);
+  }
+
+  /* Footer: copyright on its own line, links below it. */
+  .site-footer .wrap > div {
+    gap: 0 var(--s3);
+  }
+
+  .site-footer .wrap > div > span {
+    flex-basis: 100%;
   }
 
   .contact-list a {
