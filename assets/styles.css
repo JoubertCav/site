@@ -158,11 +158,6 @@ p {
   text-decoration: none;
 }
 
-/* Keep the ANPEC page available while hiding its navigation tab. */
-.nav-links a[href$="anpec.html"] {
-  display: none;
-}
-
 .nav-links a::after {
   content: "";
   position: absolute;
@@ -411,7 +406,6 @@ p {
 .hub-card,
 .folder-card,
 .tile,
-.diagram,
 .content-card {
   border: 1px solid var(--line);
   border-radius: 8px;
@@ -537,46 +531,6 @@ p {
   margin-top: 2.25rem;
 }
 
-.anpec-library {
-  display: grid;
-  gap: clamp(1.5rem, 3vw, 2.25rem);
-  margin-top: 2.25rem;
-}
-
-.anpec-pair {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: clamp(1rem, 2.4vw, 1.5rem);
-}
-
-.anpec-excel {
-  display: flex;
-  align-self: start;
-  align-items: flex-start;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 1rem;
-  min-height: 180px;
-  padding: 1.25rem;
-  border: 1px dashed var(--line);
-  border-radius: 8px;
-  background: color-mix(in srgb, var(--white) 94%, transparent);
-}
-
-.anpec-excel h3 {
-  margin-bottom: 0.45rem;
-  font-size: 1.2rem;
-}
-
-.anpec-excel p:not(.eyebrow) {
-  line-height: 1.5;
-}
-
-.anpec-excel .coming-soon-badge {
-  flex-shrink: 0;
-  margin: 0;
-}
-
 .book-card {
   display: flex;
   flex-direction: column;
@@ -604,10 +558,6 @@ p {
   border: 1px solid var(--line);
   border-radius: 6px;
   box-shadow: 0 16px 34px rgba(27, 26, 23, 0.16);
-}
-
-#anpec .book-card img {
-  aspect-ratio: 1055 / 1491;
 }
 
 [data-theme="dark"] .book-card img,
@@ -651,95 +601,6 @@ p {
 
 .book-card p {
   line-height: 1.5;
-}
-
-.diagram-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1rem;
-  margin-top: 2rem;
-}
-
-.diagram {
-  display: block;
-  overflow: hidden;
-  color: var(--body);
-  text-decoration: none;
-  transition: border-color 160ms ease, transform 160ms ease, background 160ms ease;
-}
-
-.diagram:hover {
-  border-color: var(--claret);
-  transform: translateY(-2px);
-  background: var(--white);
-}
-
-.diagram svg {
-  width: 100%;
-  aspect-ratio: 1.45;
-  display: block;
-  background:
-    linear-gradient(135deg, var(--paper-deep), color-mix(in srgb, var(--paper) 70%, var(--paper-deep)));
-}
-
-.diagram div {
-  padding: 1rem;
-}
-
-.diagram h3 {
-  margin-bottom: 0.35rem;
-  font-size: 1.1rem;
-}
-
-.diagram-list {
-  margin-top: 2rem;
-  border-top: 1px solid var(--line);
-}
-
-.diagram-list-item {
-  display: grid;
-  grid-template-columns: 3.25rem minmax(0, 1fr) auto;
-  gap: 1rem;
-  align-items: baseline;
-  padding: 1.15rem 0;
-  border-bottom: 1px solid var(--line);
-}
-
-.diagram-no {
-  color: var(--muted);
-  font-family: "Courier New", Courier, monospace;
-  font-size: 0.78rem;
-  letter-spacing: 0.08em;
-}
-
-.diagram-list-item h3 {
-  margin-bottom: 0.25rem;
-  font-size: clamp(1.18rem, 2vw, 1.55rem);
-}
-
-.diagram-list-item a {
-  color: var(--ink);
-  text-decoration: none;
-  border-bottom: 1px solid var(--line-strong);
-}
-
-.diagram-list-item a:hover {
-  color: var(--claret);
-  border-color: var(--claret);
-}
-
-.diagram-list-item p {
-  max-width: 58ch;
-  margin: 0;
-}
-
-.diagram-status {
-  color: var(--muted);
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
 }
 
 .contact-box {
@@ -852,7 +713,6 @@ p {
     grid-template-columns: 1fr;
   }
 
-  .diagram-grid,
   .hub-grid,
   .card-grid,
   .folder-grid,
@@ -864,16 +724,6 @@ p {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .anpec-pair {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .anpec-excel {
-    grid-column: 1 / -1;
-    align-items: center;
-    flex-direction: row;
-    min-height: 96px;
-  }
 }
 
 @media (max-width: 640px) {
@@ -974,15 +824,6 @@ p {
     gap: 0.45rem;
   }
 
-  .diagram-list-item {
-    grid-template-columns: 1fr;
-    gap: 0.4rem;
-  }
-
-  .diagram-status {
-    justify-self: start;
-  }
-
   .hub-card,
   .folder-card,
   .content-card {
@@ -991,24 +832,13 @@ p {
 
   .hub-card:hover,
   .folder-card:hover,
-  .book-card:hover,
-  .diagram:hover {
+  .book-card:hover {
     transform: none;
   }
 
   .book-library {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0.75rem;
-  }
-
-  .anpec-pair {
-    gap: 0.75rem;
-  }
-
-  .anpec-excel {
-    align-items: flex-start;
-    flex-direction: column;
-    min-height: 0;
   }
 
   .book-card {
@@ -1029,8 +859,7 @@ p {
   .nav-links,
   .hero-actions,
   .page-actions,
-  .book-library,
-  .anpec-pair {
+  .book-library {
     grid-template-columns: 1fr;
   }
 

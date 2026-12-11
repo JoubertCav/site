@@ -16,46 +16,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://joubertcav.github.io/site/anpec.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://joubertcav.github.io/site/diagrams/real-analysis.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://joubertcav.github.io/site/diagrams/probability-statistics.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://joubertcav.github.io/site/diagrams/micro.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://joubertcav.github.io/site/diagrams/macro.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://joubertcav.github.io/site/diagrams/econometrics.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://joubertcav.github.io/site/diagrams/econometrics/population-regression/index.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://joubertcav.github.io/site/diagrams/econometrics/population-regression/population-regression-sequence.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://joubertcav.github.io/site/contact.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>

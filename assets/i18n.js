@@ -15,7 +15,6 @@
     "nav.presentation": "Apresentação",
     "nav.works": "Trabalhos",
     "nav.lecture": "Notas de Aula",
-    "nav.anpec": "ANPEC",
     "nav.contact": "Contato",
 
     // Home
@@ -94,27 +93,6 @@
     "tc.gt.p": "Conceitos de equilíbrio para jogos estáticos e dinâmicos, o que muda quando o jogo se repete ou a informação é privada, e as aplicações econômicas de cada caso.",
     "tc.pe": "Economia Política",
     "tc.pe.p": "Como decisões políticas se tornam política pública: escolha coletiva e instituições, votação, redistribuição e se os eleitores conseguem de fato cobrar de quem ganha.",
-
-    // ANPEC
-    "title.anpec": "ANPEC | Joubert Cavalcante",
-    "an.eyebrow": "ANPEC",
-    "an.h1": "Preparação para a ANPEC.",
-    "an.subtitle": "Notas de estudo e bancos de questões para o exame de admissão à pós-graduação em economia, organizados por disciplina para você se concentrar na que mais precisa.",
-    "an.label": "Materiais",
-    "an.h2": "Notas e bancos de questões por disciplina",
-    "an.lead": "Quatro disciplinas. Para cada uma, notas para estudar e questões anteriores para testar se o estudo funcionou.",
-    "an.kicker": "Notas ANPEC",
-    "an.questions": "Banco de questões ANPEC",
-    "an.excel.kicker": "Mapa de questões em Excel",
-    "an.excel.p": "Aqui ficará uma planilha que mapeia cada questão deste banco por tema e por ano.",
-    "an.math": "Matemática",
-    "an.math.p": "Cálculo, álgebra linear e otimização, com as sequências, os sistemas e as rotinas de resolução mais exigidos pela prova.",
-    "an.micro": "Microeconomia",
-    "an.micro.p": "Teoria do consumidor e da firma, equilíbrio e bem-estar, escolha sob incerteza e interação estratégica.",
-    "an.macro": "Macroeconomia",
-    "an.macro.p": "Crescimento e economia monetária, IS-LM e economia aberta, inflação e expectativas, e os principais debates de política em torno deles.",
-    "an.stat": "Estatística",
-    "an.stat.p": "Probabilidade e distribuições e, depois, estimação, testes de hipóteses e regressão, sempre perguntando como interpretar um resultado, e não apenas como calculá-lo.",
 
     // Contact
     "title.contact": "Contato | Joubert Cavalcante",

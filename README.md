@@ -7,8 +7,7 @@ Static personal academic website for GitHub Pages.
 - `index.html`: presentation and homepage
 - `presentation.html`: redirect to the homepage for old links
 - `works.html`: papers, projects, and notes
-- `teaching.html`: undergraduate, graduate, and ANPEC materials
-- `diagrams/`: micro, macro, and econometrics diagram pages
+- `teaching.html`: graduate lecture notes
 - `contact.html`: contact and academic links
 - `404.html`: styled not-found page for GitHub Pages
 - `robots.txt` / `sitemap.xml`: crawler guidance for search engines
